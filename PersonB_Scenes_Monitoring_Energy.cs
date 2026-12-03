@@ -246,9 +246,9 @@ async function load(){
 const s=await (await fetch('/api/state')).json();
 fill('user',s.users,true);
 msg.textContent=s.message;
-devices.innerHTML=s.devices.map(d=>'<div class="row"><span>'+d.Name+' <small>'+d.Room+' / '+d.watts+'W</small></span><button class="'+(d.on?'on':'')+'" onclick="sw(\''+d.Id+'\','+!d.on+')">'+(d.on?'ON':'OFF')+'</button></div>').join('');
+devices.innerHTML=s.devices.map(d=>'<div class="row"><span>'+d.name+' <small>'+d.room+' / '+d.watts+'W</small></span><button class="'+(d.on?'on':'')+'" onclick="sw(\''+d.id+'\','+!d.on+')">'+(d.on?'ON':'OFF')+'</button></div>').join('');
 rooms.innerHTML=s.rooms.map(r=>'<div class="row"><span>'+r+'</span><span><button onclick="grp(\''+r+'\',true)">All on</button><button onclick="grp(\''+r+'\',false)">All off</button></span></div>').join('');
-scenes.innerHTML=s.scenes.map(c=>'<button onclick="scene(\''+c.Name+'\')">'+c.Name+'</button>'+(c.Time?' <small>at '+c.Time+'</small>':'')).join('<br>');
+scenes.innerHTML=s.scenes.map(c=>'<button onclick="scene(\''+c.name+'\')">'+c.name+'</button>'+(c.time?' <small>at '+c.time+'</small>':'')).join('<br>');
 document.getElementById('temp').value=s.temp;
 limit.textContent='  (rule: '+s.limit+'+ runs Cool Down)';
 time.value=s.time;
