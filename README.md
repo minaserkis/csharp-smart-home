@@ -38,4 +38,8 @@ A small C# smart home app for a team of 2. It runs as a simple web page.
 2. افتح terminal في الفولدر وشغّل `dotnet run` (محتاج .NET 8).
 3. افتح `http://localhost:5080`.
 
-الصور: `UML_Patterns.png` (رسم الـ patterns) و `GUI_Screenshot.png` (شكل الصفحة).
+الصور: `UML_Patterns.svg` (رسم الـ patterns) و `GUI_Screenshot.svg` (شكل الصفحة).
+
+![UML](UML_Patterns.svg)
+
+![GUI](GUI_Screenshot.svg)
